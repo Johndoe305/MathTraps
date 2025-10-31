@@ -1,0 +1,2 @@
+# MathTraps
+Scripts for roblox 
